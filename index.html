@@ -6,7 +6,7 @@
   <title>Roshan Kumar — Principal Engineer | Android, Cloud &amp; Engineering Leadership</title>
   <meta name="description" content="Roshan Kumar is a Principal Engineer with 8+ years across Android (Java/Kotlin), technical leadership, engineering delivery and AWS/GCP cloud production operations. Writes about Git, Linux and DevOps on Medium.">
   <link rel="canonical" href="https://roshan1895.github.io/">
-  <meta name="theme-color" content="#070a12">
+  <meta name="theme-color" content="#080c11">
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Roshan Kumar — Principal Engineer">
@@ -21,9 +21,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/profile.jpg">
-  <link rel="stylesheet" href="assets/style.css?v=8">
+  <link rel="stylesheet" href="assets/style.css?v=9">
 
   <script>
     (function () {
@@ -101,10 +101,10 @@
           <span aria-hidden="true">→</span>
         </a>
         <h1>
-          Roshan Kumar
+          <span class="name">Roshan Kumar</span>
           <span class="role-line">
             <span class="role-static">I'm a</span>
-            <span class="role-rotate" id="roleRotate" aria-live="polite">Principal Engineer</span>
+            <span class="role-rotate" id="roleRotate" aria-live="polite">Principal Engineer</span><span class="caret" aria-hidden="true"></span>
           </span>
         </h1>
         <p class="lead">
@@ -122,8 +122,7 @@
             Download résumé
           </a>
           <a class="btn btn-ghost" href="#articles">Read my articles</a>
-        </div>
-        <div class="social-row" aria-label="Profiles">
+          <div class="social-row" aria-label="Profiles">
           <a href="https://www.linkedin.com/in/roshan1895" target="_blank" rel="noopener" aria-label="LinkedIn">
             <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
           </a>
@@ -136,14 +135,18 @@
           <a href="mailto:kroshan1895@gmail.com" aria-label="Email">
             <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
           </a>
+          </div>
         </div>
         <div class="open-roles">
-          <div class="or-head"><span class="dot"></span>Open to opportunities</div>
-          <div class="or-roles"><span>Technical Lead</span><span>Engineering Lead</span><span>Principal Engineer</span><span>Android Lead</span><span>Senior Android Engineer</span></div>
-          <div class="or-info">
-            <span class="or-item"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg><b>Hybrid</b> · <b>Remote</b> · <b>Work from office</b></span>
-            <span class="or-item"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Delhi NCR: <b>Noida</b> · <b>Gurgaon</b> · <b>Delhi</b></span>
-          </div>
+          <div class="or-bar"><span class="dot"></span><span class="or-title">Open to opportunities</span><span class="or-file">availability.yml</span></div>
+          <dl class="or-kv">
+            <dt>roles</dt>
+            <dd class="or-roles"><span>Technical Lead</span><span>Engineering Lead</span><span>Principal Engineer</span><span>Android Lead</span><span>Senior Android Engineer</span></dd>
+            <dt>mode</dt>
+            <dd><b>Hybrid</b> · <b>Remote</b> · <b>Work from office</b></dd>
+            <dt>location</dt>
+            <dd>Delhi NCR · <b>Noida</b> · <b>Gurgaon</b> · <b>Delhi</b></dd>
+          </dl>
         </div>
       </div>
 
@@ -713,30 +716,29 @@ leadership · android · cloud-ops
       </div>
       <div class="rec-grid">
         <div class="rec-col spot reveal">
-          <h3><span class="rec-ic">🏆</span>Awards</h3>
+          <div class="rec-head"><span class="rec-ic c-orange"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span><h3>Awards</h3><span class="tg-count">4</span></div>
           <ul class="rec-list">
-            <li><b>Excellence Award 2024–25</b><span>Plaxonic Technologies · Sep 2025</span></li>
-            <li><b>Excellence Award 2023–24</b><span>Plaxonic Technologies · Sep 2024</span></li>
-            <li><b>Most Promising Employee 2018–19</b><span>Plaxonic Technologies · Sep 2019</span></li>
-            <li><b>Code Decode Competition, 2nd place</b><span>Mar 2016</span></li>
+            <li><span class="rec-year">2025</span><span class="rec-txt"><b>Excellence Award 2024–25</b><span>Plaxonic Technologies · Sep 2025</span></span></li>
+            <li><span class="rec-year">2024</span><span class="rec-txt"><b>Excellence Award 2023–24</b><span>Plaxonic Technologies · Sep 2024</span></span></li>
+            <li><span class="rec-year">2019</span><span class="rec-txt"><b>Most Promising Employee 2018–19</b><span>Plaxonic Technologies · Sep 2019</span></span></li>
+            <li><span class="rec-year">2016</span><span class="rec-txt"><b>Code Decode Competition, 2nd place</b><span>Mar 2016</span></span></li>
           </ul>
         </div>
         <div class="rec-col spot reveal">
-          <h3><span class="rec-ic">📜</span>Certifications</h3>
+          <div class="rec-head"><span class="rec-ic c-blue"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Certifications</h3><span class="tg-count">6</span></div>
           <ul class="rec-list">
-            <li><b>Career Essentials in GitHub</b><span>GitHub · Oct 2026</span></li>
-            <li><b>Google Play Academy: Store Listing</b><span>Google · Apr 2026</span></li>
-            <li><b>Cloud Technical Series: AI in Action</b><span>Google Cloud APAC · Apr 2026</span></li>
-            <li><b>Claude 101</b><span>Anthropic · Jan 2026</span></li>
-            <li><b>Android Mobile Certification</b><span>Google · Jan 2021</span></li>
-            <li><b>Design Patterns for Mobile Architecture</b><span>LinkedIn Learning · Jul 2020</span></li>
+            <li><span class="tool-ic"><img src="assets/icons/github.svg" alt="" width="18" height="18" loading="lazy"></span><span class="rec-txt"><b>Career Essentials in GitHub</b><span>GitHub</span></span><time>Oct 2026</time></li>
+            <li><span class="tool-ic"><img src="assets/icons/googleplay.svg" alt="" width="18" height="18" loading="lazy"></span><span class="rec-txt"><b>Google Play Academy: Store Listing</b><span>Google</span></span><time>Apr 2026</time></li>
+            <li><span class="tool-ic"><img src="assets/icons/googlecloud.svg" alt="" width="18" height="18" loading="lazy"></span><span class="rec-txt"><b>Cloud Technical Series: AI in Action</b><span>Google Cloud APAC</span></span><time>Apr 2026</time></li>
+            <li><span class="tool-ic"><img src="assets/icons/claude.svg" alt="" width="18" height="18" loading="lazy"></span><span class="rec-txt"><b>Claude 101</b><span>Anthropic</span></span><time>Jan 2026</time></li>
+            <li><span class="tool-ic"><img src="assets/icons/androidstudio.svg" alt="" width="18" height="18" loading="lazy"></span><span class="rec-txt"><b>Android Mobile Certification</b><span>Google</span></span><time>Jan 2021</time></li>
+            <li><span class="tool-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="#0a66c2"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></span><span class="rec-txt"><b>Design Patterns for Mobile Architecture</b><span>LinkedIn Learning</span></span><time>Jul 2020</time></li>
           </ul>
         </div>
-        <div class="rec-col spot reveal">
-          <h3><span class="rec-ic">🎓</span>Education</h3>
-          <ul class="rec-list">
-            <li><b>B.Tech, Computer Science &amp; Engineering</b><span>Vivekanand Institute of Technology &amp; Science, Ghaziabad (AKTU) · 2013–2017</span></li>
-          </ul>
+        <div class="rec-edu spot reveal">
+          <span class="rec-ic c-green"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+          <div class="rec-txt"><span class="fp-k">Education</span><b>B.Tech, Computer Science &amp; Engineering</b><span>Vivekanand Institute of Technology &amp; Science, Ghaziabad (AKTU)</span></div>
+          <span class="rec-years">2013 — 2017</span>
         </div>
       </div>
     </div>
@@ -750,14 +752,6 @@ leadership · android · cloud-ops
         <p class="kicker">09 / Contact</p>
         <h2>Let's build something <span class="grad">reliable</span> together</h2>
         <p>Currently looking for my next leadership role in mobile and engineering delivery.</p>
-        <div class="open-roles or-center">
-          <div class="or-head"><span class="dot"></span>Open to opportunities</div>
-          <div class="or-roles"><span>Technical Lead</span><span>Engineering Lead</span><span>Principal Engineer</span><span>Android Lead</span><span>Senior Android Engineer</span></div>
-          <div class="or-info">
-            <span class="or-item"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg><b>Hybrid</b> · <b>Remote</b> · <b>Work from office</b></span>
-            <span class="or-item"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Delhi NCR: <b>Noida</b> · <b>Gurgaon</b> · <b>Delhi</b></span>
-          </div>
-        </div>
         <div class="cta-row center">
           <a class="btn btn-primary" href="mailto:kroshan1895@gmail.com">
             <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
